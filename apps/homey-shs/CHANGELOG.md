@@ -1,6 +1,29 @@
 # Changelog
 
 
+## [13.5.5] - 2026-11-30
+
+### GitHub Container Registry
+
+### Core
+- Reduces memory usage of Homey’s main process.
+- Updates translations.
+- Updates the built-in web app.
+- Various security fixes.
+- Corrects currency for several countries.
+### Flow
+- Folders that still contain Flows or other folders can no longer be deleted.
+### Zigbee
+- Updates various components to the latest version.
+- Various stability and performance improvements.
+- Fixes an issue where pairing some battery-powered Zigbee devices could fail or stall.
+
+Release Notes: https://homey.app/en-us/wiki/homey-shs-changelog/
+
+Weitere Informationen: https://ghcr.io/athombv/homey-shs
+
+---
+
 ## [13.5.4.1] - 2026-11-12
 
 ### GitHub Container Registry
