@@ -7,14 +7,14 @@
 [![CodeFactor][codefactor-badge]][codefactor-url]
 
 <!-- BADGES-START -->
-![Version](https://img.shields.io/badge/version-v2.5.0.22.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--26-green)
+![Version](https://img.shields.io/badge/version-v2.5.0.22.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--11--30-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Image Size](https://img.shields.io/badge/size-12_MB-informational)
 ![Upstream](https://img.shields.io/badge/upstream-v2.5.0p22-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2FCheckmk%2Fcheckmk-informational)
-![Commit](https://img.shields.io/badge/commit-335a837be83de4dc3d744b81896c4b5e65fb6b82-informational)
+![Commit](https://img.shields.io/badge/commit-7b16f2af84f215a4f2f25930e24878c7cb9fb8fd-informational)
 <!-- BADGES-END -->
 
 Stellt den offiziellen Checkmk-Agenten als Home-Assistant-App auf TCP-Port
