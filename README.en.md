@@ -152,15 +152,15 @@ Proxy to externally running OpenCCU
 HomeMatic/homematicIP CCU central based on OpenCCU (Snapshot)
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.89.14.20261129-5d199a0-ha1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--29-green)
+![Version](https://img.shields.io/badge/version-v3.89.14.20261202-e1c8498-ha1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--03-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Privileged](https://img.shields.io/badge/privileged-IPC_LOCK%7CSYS_ADMIN%7CSYS_RAWIO%7CSYS_RESOURCE%7CNET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261129-5d199a0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261202-e1c8498-yellow)
 ![Repo](https://img.shields.io/badge/repo-https%3A%2F%2Fgithub.com%2FOpenCCU%2FOpenCCU-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Ab2267374333951932ae9c8f476d8a683386c54cf734e80a8b0fd2dc0931b119a-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Aeddb289137909df5cceae0e36205c21325c9976a8d18548f60a24a537875c9e2-informational)
 
 ## [🏠 OpenCCU HAP/DRAP-Helper (HA Repo)](apps/openccu-hapdrap/)
 
@@ -240,18 +240,18 @@ Portainer Agent with selectable LTS/STS channel.
 
 Secure remote access with Pangolin tunnels.
 
-![Version](https://img.shields.io/badge/version-v1.20.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v1.21.0-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--03-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Image Size](https://img.shields.io/badge/size-36_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.20.1-yellow)
+![Image Size](https://img.shields.io/badge/size-39_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.21.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fnewt-informational)
-![Commit](https://img.shields.io/badge/commit-745110e75fefd6139ada2895818d9a3529c8e33d-informational)
+![Commit](https://img.shields.io/badge/commit-70ffeedae4507b828c4095a758a8823708cfb491-informational)
 
 ### [🍃 Pangolin - Olm Client](apps/pangolin-olm/)
 
