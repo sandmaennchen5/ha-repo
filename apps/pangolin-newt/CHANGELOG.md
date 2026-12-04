@@ -1,6 +1,34 @@
 # Changelog
 
 
+## [1.21.0] - 2026-12-03
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/newt@sha256:f73152e6397df90f399878ed980405e4c4d22cb69d241cb5fb14f8a3b129c84f`
+- Docker Hub: `docker.io/fosrl/newt@sha256:f73152e6397df90f399878ed980405e4c4d22cb69d241cb5fb14f8a3b129c84f`
+**Tag:** `1.21.0`
+
+
+## What's Changed
+* Add support for CIDR aliases
+* Add machine client id to headers for private HTTP resources
+* Fix resync targets dropped before the tunnel is up when applying blueprints
+* Bug fixes and improvements
+
+
+## New Contributors
+* @blakey108 made their first contribution in https://github.com/fosrl/newt/pull/487
+* @itsjxck made their first contribution in https://github.com/fosrl/newt/pull/490
+* @lafoush made their first contribution in https://github.com/fosrl/newt/pull/413
+
+**Full Changelog**: https://github.com/fosrl/newt/compare/1.20.1...1.21.0
+
+Weitere Informationen: https://github.com/fosrl/newt/releases/latest
+
+---
+
 ## [1.20.1] - 2026-11-19
 
 ### Upstream Release Notes
