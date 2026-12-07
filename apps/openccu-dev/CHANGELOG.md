@@ -1,5 +1,45 @@
 # Changelog
 
+## 3.89.14.20261206-a6753be-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261206-a6753be`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261203-fa0834a-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261203-fa0834a`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261202-e1c8498-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261202-e1c8498`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261201-795ce39-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261201-795ce39`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261130-cfb8ff1-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261130-cfb8ff1`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261129-5d199a0-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261129-5d199a0`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261128-5fe6afc-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261128-5fe6afc`.
+- Pinned image and checked overlay; original runtime retained.
+
+## 3.89.14.20261127-e0d93fc-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261127-e0d93fc`.
+- Pinned image and checked overlay; original runtime retained.
+
 ## 3.89.14.20261125-a66ff69-ha1
 
 - Original: `ghcr.io/openccu/openccu:3.89.14.20261125-a66ff69`.

@@ -64,29 +64,29 @@ Dump1090 based feeder for FlightRadar24, FlightAware and more
 
 Expose the Checkmk monitoring agent on port 6556.
 
-![Version](https://img.shields.io/badge/version-v2.5.0.22.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--26-green)
+![Version](https://img.shields.io/badge/version-v2.5.0.22.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--11--30-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Image Size](https://img.shields.io/badge/size-12_MB-informational)
 ![Upstream](https://img.shields.io/badge/upstream-v2.5.0p22-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2FCheckmk%2Fcheckmk-informational)
-![Commit](https://img.shields.io/badge/commit-335a837be83de4dc3d744b81896c4b5e65fb6b82-informational)
+![Commit](https://img.shields.io/badge/commit-7b16f2af84f215a4f2f25930e24878c7cb9fb8fd-informational)
 
 ## [🛟 Dockhand](apps/dockhand/)
 
 Modern Docker and Compose management with Home Assistant Ingress.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v1.0.59.2-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--22-green)
+![Version](https://img.shields.io/badge/version-v1.0.60.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--11--28-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
-![Image Size](https://img.shields.io/badge/size-201_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.0.59-yellow)
+![Image Size](https://img.shields.io/badge/size-203_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.0.60-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2FFinsys%2Fdockhand-informational)
-![Commit](https://img.shields.io/badge/commit-0b194bd584a9c13fa97646ff8679b089e284a2af-informational)
+![Commit](https://img.shields.io/badge/commit-9adaa640a9098ed153cfa9586bba4f0295e7d9dc-informational)
 
 ## [⚓ Drydock](apps/drydock/)
 
@@ -108,15 +108,15 @@ Container update monitoring and automation with Home Assistant Ingress.
 Run Homey Self-Hosted Server on Home Assistant OS.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v13.5.4.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--12-green)
+![Version](https://img.shields.io/badge/version-v13.5.5-blue)
+![Updated](https://img.shields.io/badge/updated-2026--11--30-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
-![Image Size](https://img.shields.io/badge/size-284_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v13.5.4-yellow)
+![Image Size](https://img.shields.io/badge/size-285_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v13.5.5-yellow)
 ![Repo](https://img.shields.io/badge/repo-ghcr.io%2Fathombv%2Fhomey--shs-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Adbe1f5d3acd994869d18dd75930e96d9e35e824ecbde4fd66efe49bfd8c9301f-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A8525258473ce81b9255bf94829d85bdab06718fc2c3e76f131eb446a42b036b9-informational)
 
 ## [🏠 OpenCCU (HA Repo)](apps/openccu/)
 
@@ -152,15 +152,15 @@ Proxy to externally running OpenCCU
 HomeMatic/homematicIP CCU central based on OpenCCU (Snapshot)
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.89.14.20261125-a66ff69-ha1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--25-green)
+![Version](https://img.shields.io/badge/version-v3.89.14.20261202-e1c8498-ha1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--03-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Privileged](https://img.shields.io/badge/privileged-IPC_LOCK%7CSYS_ADMIN%7CSYS_RAWIO%7CSYS_RESOURCE%7CNET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261125-a66ff69-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261202-e1c8498-yellow)
 ![Repo](https://img.shields.io/badge/repo-https%3A%2F%2Fgithub.com%2FOpenCCU%2FOpenCCU-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A4b0351b4f1e553f839e25ad50d5d81d8c66054461305f04afba8c21e6795eca6-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Aeddb289137909df5cceae0e36205c21325c9976a8d18548f60a24a537875c9e2-informational)
 
 ## [🏠 OpenCCU HAP/DRAP-Helper (HA Repo)](apps/openccu-hapdrap/)
 
@@ -240,18 +240,18 @@ Portainer Agent with selectable LTS/STS channel.
 
 Secure remote access with Pangolin tunnels.
 
-![Version](https://img.shields.io/badge/version-v1.20.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v1.21.0-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--03-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Image Size](https://img.shields.io/badge/size-36_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.20.1-yellow)
+![Image Size](https://img.shields.io/badge/size-39_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.21.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fnewt-informational)
-![Commit](https://img.shields.io/badge/commit-745110e75fefd6139ada2895818d9a3529c8e33d-informational)
+![Commit](https://img.shields.io/badge/commit-70ffeedae4507b828c4095a758a8823708cfb491-informational)
 
 ### [🍃 Pangolin - Olm Client](apps/pangolin-olm/)
 

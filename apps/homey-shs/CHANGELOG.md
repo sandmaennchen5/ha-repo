@@ -1,6 +1,57 @@
 # Changelog
 
 
+## [13.6.0] - 2026-12-07
+
+### GitHub Container Registry
+
+### Energy
+- Apps can now exclude devices from Energy by default (developer documentation).
+- Fixes an issue where the Exclude from Energy setting disappeared for some devices, preventing users from including them again.
+- Fixes an issue where resetting part of a day’s Energy report could make that month show as empty in the year overview.
+### Energy Dongle
+- Adds a setting to choose the active gas or water meter when more than one is detected.
+- Adds a setting to keep the P1 passthrough port enabled.
+- Adds correction multipliers for DLMS smart meters that report values off by a fixed factor.
+### Matter
+- Fixes an issue where a thermostat could ignore a new target temperature when its mode changed at the same time, for example from a Flow.
+- Fixes duplicate Sensor Settings groups on Matter devices with several sensors.
+### Devices
+- Fixes an issue where the pairing screen could keep loading when the driver image failed to load.
+### Zigbee
+- Adds support for removing unknown nodes in Developer Tools.
+### BLE
+- Fixes an issue where apps stopped receiving Bluetooth advertisements after Homey Bridge reconnected.
+
+Release Notes: https://homey.app/en-us/wiki/homey-shs-changelog/
+
+Weitere Informationen: https://ghcr.io/athombv/homey-shs
+
+---
+
+## [13.5.5] - 2026-11-30
+
+### GitHub Container Registry
+
+### Core
+- Reduces memory usage of Homey’s main process.
+- Updates translations.
+- Updates the built-in web app.
+- Various security fixes.
+- Corrects currency for several countries.
+### Flow
+- Folders that still contain Flows or other folders can no longer be deleted.
+### Zigbee
+- Updates various components to the latest version.
+- Various stability and performance improvements.
+- Fixes an issue where pairing some battery-powered Zigbee devices could fail or stall.
+
+Release Notes: https://homey.app/en-us/wiki/homey-shs-changelog/
+
+Weitere Informationen: https://ghcr.io/athombv/homey-shs
+
+---
+
 ## [13.5.4.1] - 2026-11-12
 
 ### GitHub Container Registry

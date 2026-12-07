@@ -2,9 +2,9 @@ hidden: false
 icon: "🏠"
 stage: "stable"
 
-upstream_version: "13.5.4"
+upstream_version: "13.6.0"
 upstream_repo: "ghcr.io/athombv/homey-shs"
-upstream_commit: "sha256:dbe1f5d3acd994869d18dd75930e96d9e35e824ecbde4fd66efe49bfd8c9301f"
+upstream_commit: "sha256:98aa8f39e60b5d3fe79a8e5416e50ecffa1ac8d51b8b25df1c18709eacc4d2c0"
 changelog_url: "https://homey.app/en-us/wiki/homey-shs-changelog/"
 autoupdater: true
 
@@ -13,10 +13,10 @@ lint: ""
 yaml_lint: ""
 code_quality: ""
 
-image_size: "284 MB"
+image_size: "285 MB"
 
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-11-12"
+updated: "2026-12-07"
 source: "ghcr.io/athombv/homey-shs"
