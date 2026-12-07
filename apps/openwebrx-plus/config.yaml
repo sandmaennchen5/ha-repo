@@ -6,7 +6,6 @@ url: https://github.com/sandmaennchen5/ha-repo
 arch:
   - aarch64
 stage: experimental
-startup: application
 boot: manual
 init: false
 usb: true
