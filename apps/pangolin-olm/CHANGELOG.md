@@ -1,6 +1,31 @@
 # Changelog
 
 
+## [1.11.0.1] - 2026-12-07
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/olm@sha256:44aa5d2b6cfa274acd467ec73c24b1dc72acd6dfb6fc5a667d550d0764a5523b`
+- Docker Hub: `docker.io/fosrl/olm@sha256:44aa5d2b6cfa274acd467ec73c24b1dc72acd6dfb6fc5a667d550d0764a5523b`
+**Tag:** `1.11.0`
+
+
+## What's Changed
+* Add support for restart and disconnect commands from the server
+* Add support for DNS blocklists from the server
+* Add support for local CA injection for placeholder page when DNS blocking
+* Add logging for all DNS queries
+* Add `--disable-jit` mode to turn off JIT 
+* Support for thousands of concurrent site connections
+
+
+**Full Changelog**: https://github.com/fosrl/olm/compare/1.10.2...1.11.0
+
+Weitere Informationen: https://github.com/fosrl/olm/releases/latest
+
+---
+
 ## [1.10.2.1] - 2026-11-19
 
 ### Upstream Release Notes

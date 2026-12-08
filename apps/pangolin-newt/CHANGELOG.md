@@ -1,6 +1,34 @@
 # Changelog
 
 
+## [1.22.0] - 2026-12-07
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/newt@sha256:047ca00209592ea711a430c7858d8ef2164f3ccbb2edc8472e4a93abb0f188ca`
+- Docker Hub: `docker.io/fosrl/newt@sha256:047ca00209592ea711a430c7858d8ef2164f3ccbb2edc8472e4a93abb0f188ca`
+**Tag:** `1.22.0`
+
+
+## What's Changed
+* Add support for scraping blueprints out of K8S annotations
+* Add support for CIDR alises
+* Fix large Docker container lists not working in Pangolin UI
+* Fix overlapping resource port restrictions by merging them
+* Improve DNS looking on nodes for thousands of sites
+* Improve use route socket instead of subprocess commands on MacOS
+
+## New Contributors
+* @jaydeep-pipaliya made their first contribution in https://github.com/fosrl/newt/pull/304
+* @ccadruvi made their first contribution in https://github.com/fosrl/newt/pull/495
+
+**Full Changelog**: https://github.com/fosrl/newt/compare/1.21.0...1.22.0
+
+Weitere Informationen: https://github.com/fosrl/newt/releases/latest
+
+---
+
 ## [1.21.0] - 2026-12-03
 
 ### Upstream Release Notes

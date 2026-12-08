@@ -1,6 +1,40 @@
 # Changelog
 
 
+## [0.24.0.1] - 2026-12-07
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/cli@sha256:1b3d9ba09bdf0e7583b3b4a016410a6d6e21fd8b576a8dba18fce946df130fbb`
+- Docker Hub: `docker.io/fosrl/pangolin-cli@sha256:1b3d9ba09bdf0e7583b3b4a016410a6d6e21fd8b576a8dba18fce946df130fbb`
+**Tag:** `0.24.0`
+
+
+## What's Changed
+* Add support for manual auth to use SSH hostname config
+* Add support for restart and disconnect commands from the server
+* Add support for DNS blocklists from the server
+* Add support for local CA injection for placeholder page when DNS blocking
+* Add logging for all DNS queries
+* Add support for scraping blueprints out of K8S annotations
+* Add support for CIDR alises
+* Fix overlapping resource port restrictions by merging them
+* Fix large Docker container lists not working in Pangolin UI
+* Improve DNS looking on nodes for thousands of sites
+* Improve use route socket instead of subprocess commands on MacOS
+* Improve performance for thousands of concurrent site connections
+
+
+## New Contributors
+* @manuel-rw made their first contribution in https://github.com/fosrl/cli/pull/195
+
+**Full Changelog**: https://github.com/fosrl/cli/compare/0.23.0...0.24.0
+
+Weitere Informationen: https://github.com/fosrl/cli/releases/latest
+
+---
+
 ## [0.23.0.1] - 2026-11-19
 
 ### Upstream Release Notes
