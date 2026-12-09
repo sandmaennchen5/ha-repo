@@ -8,17 +8,17 @@
 [![CodeFactor][codefactor-badge]][codefactor-url]
 
 <!-- BADGES-START -->
-![Version](https://img.shields.io/badge/version-v0.23.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v0.24.1.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
-![Image Size](https://img.shields.io/badge/size-30_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v0.23.0-yellow)
+![Image Size](https://img.shields.io/badge/size-40_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v0.24.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fcli-informational)
-![Commit](https://img.shields.io/badge/commit-bb03d2c45ce79213c4c9b206bbd87e9846be5a9a-informational)
+![Commit](https://img.shields.io/badge/commit-d6c066ba5ef24161081545fc31f253565169df13-informational)
 <!-- BADGES-END -->
 
 Die offizielle Pangolin CLI verbindet Home Assistant OS als WireGuard-VPN-Client

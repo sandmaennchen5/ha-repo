@@ -93,15 +93,15 @@ Modern Docker and Compose management with Home Assistant Ingress.
 Container update monitoring and automation with Home Assistant Ingress.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v1.7.1.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--11-green)
+![Version](https://img.shields.io/badge/version-v1.8.0.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-153_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.7.1-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v1.8.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fcodeswhat%2Fdrydock-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A632cf3ca25c1606ac6248037672ad89ad6510640f259e8448fcc0aa460f69e15-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ab9947eafc46a322a0c449d25d00cd21f5238c54ce6748184954f41e19e8ae8f8-informational)
 
 ## [🏠 Homey Self-Hosted Server](apps/homey-shs/)
 
@@ -193,17 +193,17 @@ Browser SDR with multimon-ng ZVEI and a dedicated RTL-SDR
 
 Official Pangolin CLI and WireGuard VPN client and Site Connector for Linux.
 
-![Version](https://img.shields.io/badge/version-v0.23.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v0.24.1.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
-![Image Size](https://img.shields.io/badge/size-30_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v0.23.0-yellow)
+![Image Size](https://img.shields.io/badge/size-40_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v0.24.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fcli-informational)
-![Commit](https://img.shields.io/badge/commit-bb03d2c45ce79213c4c9b206bbd87e9846be5a9a-informational)
+![Commit](https://img.shields.io/badge/commit-d6c066ba5ef24161081545fc31f253565169df13-informational)
 
 ## [🐳 Portainer (Edition Selector)](apps/portainer/)
 
@@ -240,34 +240,34 @@ Portainer Agent with selectable LTS/STS channel.
 
 Secure remote access with Pangolin tunnels.
 
-![Version](https://img.shields.io/badge/version-v1.21.0-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--03-green)
+![Version](https://img.shields.io/badge/version-v1.22.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Image Size](https://img.shields.io/badge/size-39_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.21.0-yellow)
+![Image Size](https://img.shields.io/badge/size-57_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.22.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fnewt-informational)
-![Commit](https://img.shields.io/badge/commit-70ffeedae4507b828c4095a758a8823708cfb491-informational)
+![Commit](https://img.shields.io/badge/commit-f972fa57f08487d6bcb1fdb9405d26c6bbdd8efc-informational)
 
 ### [🍃 Pangolin - Olm Client](apps/pangolin-olm/)
 
 Advanced WireGuard client for remote access to Pangolin and Newt sites.
 
-![Version](https://img.shields.io/badge/version-v1.10.2.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v1.11.0.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
 ![Image Size](https://img.shields.io/badge/size-28_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.10.2-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v1.11.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Folm-informational)
-![Commit](https://img.shields.io/badge/commit-31b55b87f7fb2f9d81bb453acf98c9f461f5f9d4-informational)
+![Commit](https://img.shields.io/badge/commit-5b7bd43e4025ff4e1df5d0c113a2f1381bb8f69e-informational)
 
 ### [🔗 Portainer Agent LTS](apps/portainer-agent-lts/)
 
