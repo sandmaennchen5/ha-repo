@@ -3,9 +3,9 @@ icon: "🦎"
 stage: "stable"
 
 version_strategy: "upstream_revision"
-upstream_version: "0.24.0"
+upstream_version: "0.24.1"
 upstream_repo: "github.com/fosrl/cli"
-upstream_commit: "856471a037a1f70002b77813ab02c5c55e2c7e06"
+upstream_commit: "d6c066ba5ef24161081545fc31f253565169df13"
 autoupdater: true
 
 build: ""
@@ -16,5 +16,5 @@ image_size: "30 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-12-07"
+updated: "2026-12-08"
 source: "github.com/fosrl/cli"

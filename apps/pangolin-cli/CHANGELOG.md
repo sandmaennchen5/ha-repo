@@ -1,6 +1,27 @@
 # Changelog
 
 
+## [0.24.1.1] - 2026-12-08
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/cli@sha256:bdfc554902dbe7bd8180f3b18852e6f820af9d2aa7ea839dbee9851361de9e1a`
+- Docker Hub: `docker.io/fosrl/pangolin-cli@sha256:bdfc554902dbe7bd8180f3b18852e6f820af9d2aa7ea839dbee9851361de9e1a`
+**Tag:** `0.24.1`
+
+
+## What's Changed
+* Add support for env vars in all blueprints including annotations
+* Add support for restricting k8s namespace with `KUBERNETES_NAMESPACE` and `--kubernetes-namespace`
+
+
+**Full Changelog**: https://github.com/fosrl/cli/compare/0.24.0...0.24.1
+
+Weitere Informationen: https://github.com/fosrl/cli/releases/latest
+
+---
+
 ## [0.24.0.1] - 2026-12-07
 
 ### Upstream Release Notes

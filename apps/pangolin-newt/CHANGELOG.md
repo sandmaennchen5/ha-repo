@@ -1,6 +1,27 @@
 # Changelog
 
 
+## [1.22.1] - 2026-12-08
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/newt@sha256:477f1929fc9e2c7180e776d16b0c6b69a6603e5fadf07035ff09e9fa69680a06`
+- Docker Hub: `docker.io/fosrl/newt@sha256:477f1929fc9e2c7180e776d16b0c6b69a6603e5fadf07035ff09e9fa69680a06`
+**Tag:** `1.22.1`
+
+
+## What's Changed
+* Add support for env vars in all blueprints including annotations
+* Add support for restricting k8s namespace with `KUBERNETES_NAMESPACE` and `--kubernetes-namespace`
+
+
+**Full Changelog**: https://github.com/fosrl/newt/compare/1.22.0...1.22.1
+
+Weitere Informationen: https://github.com/fosrl/newt/releases/latest
+
+---
+
 ## [1.22.0] - 2026-12-07
 
 ### Upstream Release Notes
