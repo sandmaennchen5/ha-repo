@@ -8,17 +8,17 @@
 [![CodeFactor][codefactor-badge]][codefactor-url]
 
 <!-- BADGES-START -->
-![Version](https://img.shields.io/badge/version-v1.11.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
+![Version](https://img.shields.io/badge/version-v1.11.2.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--10-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Image Size](https://img.shields.io/badge/size-28_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.11.0-yellow)
+![Image Size](https://img.shields.io/badge/size-31_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.11.2-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Folm-informational)
-![Commit](https://img.shields.io/badge/commit-5b7bd43e4025ff4e1df5d0c113a2f1381bb8f69e-informational)
+![Commit](https://img.shields.io/badge/commit-4bd0c917271177c69060de5970571e1f94a5b9e8-informational)
 <!-- BADGES-END -->
 
 Olm verbindet Home Assistant OS über einen verschlüsselten WireGuard-Tunnel mit

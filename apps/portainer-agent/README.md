@@ -7,15 +7,15 @@
 [![CodeFactor][codefactor-badge]][codefactor-url]
 
 <!-- BADGES-START -->
-![Version](https://img.shields.io/badge/version-v2026.11.2-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--19-green)
+![Version](https://img.shields.io/badge/version-v2026.12.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--10-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-75_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v3.1.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.2.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fagent-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A9be7351d0da45a71748059a4616379bd4b2fcd595419c506bbf3917ce5194063-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Aaac1239a4ee00252126e804d30292f16422a045423ec0377578c2e1ee56d8a63-informational)
 <!-- BADGES-END -->
 
 Portainer Agent with LTS/STS selection, environment options and Watchdog support. It intentionally has no Web UI, storage migration, import or export.

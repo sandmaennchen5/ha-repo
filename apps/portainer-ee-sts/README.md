@@ -8,15 +8,15 @@
 
 <!-- BADGES-START -->
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.1.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--18-green)
+![Version](https://img.shields.io/badge/version-v3.2.0.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-87_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v3.1.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.2.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ee-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Abec9330d21c9498189c88c33e32ca6d20ae94ed21cfd4be6d2a991cab1fe5c83-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A0835af829ad628278d7baf2ae7ac5624f07ca6ed0d16e2a0740b91fc243f5a33-informational)
 <!-- BADGES-END -->
 
 Portainer CE/BE with LTS/STS selection, Home Assistant Ingress, per-user login retention, selectable storage, import/export and Watchdog support.
