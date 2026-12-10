@@ -1,6 +1,30 @@
 # Changelog
 
 
+## [1.11.2.1] - 2026-12-10
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/olm@sha256:0aa4f4431da0364fc273a39c4b3e15cdb2386f68e60b62dc582d52da72767d97`
+- Docker Hub: `docker.io/fosrl/olm@sha256:0aa4f4431da0364fc273a39c4b3e15cdb2386f68e60b62dc582d52da72767d97`
+**Tag:** `1.11.2`
+
+## What's Changed
+* Fix compress and size-limit UDP replies from the DNS proxy
+* Fix answer DNS over TCP and stop dropping large upstream answers
+* Fix bind local DNS queries with IP_UNICAST_IF on Linux
+* Performance improvements
+
+## New Contributors
+* @pcbeingused33 made their first contribution in https://github.com/fosrl/olm/pull/212
+
+**Full Changelog**: https://github.com/fosrl/olm/compare/1.11.1...1.11.2
+
+Weitere Informationen: https://github.com/fosrl/olm/releases/latest
+
+---
+
 ## [1.11.0.1] - 2026-12-07
 
 ### Upstream Release Notes

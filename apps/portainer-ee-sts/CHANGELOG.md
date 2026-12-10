@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [3.2.0.1] - 2026-12-09
+
+### Docker Hub
+
+- Docker Hub image: `docker.io/portainer/portainer-ee:3.2.0-alpine`
+- Digest: `sha256:0835af829ad628278d7baf2ae7ac5624f07ca6ed0d16e2a0740b91fc243f5a33`
+- Aktualisiert auf Docker Hub: 2026-12-09
+
+Weitere Informationen: https://docker.io/portainer/portainer-ee
+
+---
+
 ## [3.1.0.1] - 2026-11-18
 
 ### Docker Hub

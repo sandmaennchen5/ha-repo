@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [3.2.0.1] - 2026-12-09
+
+### Docker Hub
+
+- Docker Hub image: `docker.io/portainer/agent:3.2.0-alpine`
+- Digest: `sha256:aac1239a4ee00252126e804d30292f16422a045423ec0377578c2e1ee56d8a63`
+- Aktualisiert auf Docker Hub: 2026-12-09
+
+Weitere Informationen: https://docker.io/portainer/agent
+
+---
+
 ## [3.1.0.1] - 2026-11-18
 
 ### Docker Hub
