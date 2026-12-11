@@ -1,6 +1,29 @@
 # Changelog
 
 
+## [0.24.2.1] - 2026-12-10
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/cli@sha256:a29dd7fae520e1a4b1764de5570c9d9a26d492e9aa10c13cca05bab9a7248429`
+- Docker Hub: `docker.io/fosrl/pangolin-cli@sha256:a29dd7fae520e1a4b1764de5570c9d9a26d492e9aa10c13cca05bab9a7248429`
+**Tag:** `0.24.2`
+
+
+## What's Changed
+* Fix compress and size-limit UDP replies from the DNS proxy
+* Fix answer DNS over TCP and stop dropping large upstream answers
+* Fix bind local DNS queries with IP_UNICAST_IF on Linux
+* Performance improvements
+
+
+**Full Changelog**: https://github.com/fosrl/cli/compare/0.24.1...0.24.2
+
+Weitere Informationen: https://github.com/fosrl/cli/releases/latest
+
+---
+
 ## [0.24.1.1] - 2026-12-08
 
 ### Upstream Release Notes
