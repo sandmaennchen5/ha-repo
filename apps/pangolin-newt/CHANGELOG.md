@@ -1,6 +1,28 @@
 # Changelog
 
 
+## [1.22.2] - 2026-12-11
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/newt@sha256:811c1b8c383f344b60e9a264bcc4b087496de9b4a56637e7fc78e3b43c587f34`
+- Docker Hub: `docker.io/fosrl/newt@sha256:811c1b8c383f344b60e9a264bcc4b087496de9b4a56637e7fc78e3b43c587f34`
+**Tag:** `1.22.2`
+
+
+## What's Changed
+* Add blueprints let K8S services add index-free targets to a shared resource
+* Add blueprints allow naming K8S Service targets
+* Fix keep a K8S service's first target name when it adds a target
+
+
+**Full Changelog**: https://github.com/fosrl/newt/compare/1.22.1...1.22.2
+
+Weitere Informationen: https://github.com/fosrl/newt/releases/latest
+
+---
+
 ## [1.22.1] - 2026-12-08
 
 ### Upstream Release Notes

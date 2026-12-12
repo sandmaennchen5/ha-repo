@@ -1,6 +1,28 @@
 # Changelog
 
 
+## [0.24.3.1] - 2026-12-11
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/cli@sha256:6d3d7e3ad591c600f2542a48ca4b342efc89ea17aa10fdca8c594c6d80100beb`
+- Docker Hub: `docker.io/fosrl/pangolin-cli@sha256:6d3d7e3ad591c600f2542a48ca4b342efc89ea17aa10fdca8c594c6d80100beb`
+**Tag:** `0.24.3`
+
+
+## What's Changed
+* Add blueprints let K8S services add index-free targets to a shared resource
+* Add blueprints allow naming K8S Service targets
+* Fix keep a K8S service's first target name when it adds a target
+
+
+**Full Changelog**: https://github.com/fosrl/cli/compare/0.24.2...0.24.3
+
+Weitere Informationen: https://github.com/fosrl/cli/releases/latest
+
+---
+
 ## [0.24.2.1] - 2026-12-10
 
 ### Upstream Release Notes

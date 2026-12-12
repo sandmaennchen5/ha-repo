@@ -10,9 +10,9 @@ stage: "deprecated"
 # Upstream-Informationen
 # -----------------------------------------
 
-upstream_version: "1.22.1"
+upstream_version: "1.22.2"
 upstream_repo: "github.com/fosrl/newt"
-upstream_commit: "f972fa57f08487d6bcb1fdb9405d26c6bbdd8efc"
+upstream_commit: "7bc36b000467571f65b9e9529a3e957642df4bae"
 autoupdater: true
 
 # -----------------------------------------
@@ -37,5 +37,5 @@ image_size: "57 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-12-08"
+updated: "2026-12-11"
 source: "github.com/fosrl/newt"
