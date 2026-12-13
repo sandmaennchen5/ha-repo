@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.89.14.20261213-cadabdd-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.14.20261213-cadabdd`.
+- Pinned image and checked overlay; original runtime retained.
+
 ## 3.89.14.20261209-c9b6bec-ha1
 
 - Original: `ghcr.io/openccu/openccu:3.89.14.20261209-c9b6bec`.
