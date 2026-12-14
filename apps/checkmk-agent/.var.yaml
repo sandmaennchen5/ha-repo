@@ -4,9 +4,9 @@ stage: "stable"
 
 version_strategy: "checkmk_numeric_revision"
 upstream_strategy: "github_release_branch"
-upstream_version: "2.5.0p22"
+upstream_version: "2.5.0p24"
 upstream_repo: "github.com/Checkmk/checkmk"
-upstream_commit: "7b16f2af84f215a4f2f25930e24878c7cb9fb8fd"
+upstream_commit: "a13eb7e74ceaa5686dee75356508ff1f07ba7457"
 autoupdater: true
 
 build: ""
@@ -17,5 +17,5 @@ image_size: "12 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-11-30"
+updated: "2026-12-14"
 source: "github.com/Checkmk/checkmk"

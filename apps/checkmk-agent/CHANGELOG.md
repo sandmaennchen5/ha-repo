@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [2.5.0.24.1] - 2026-12-14
+
+### Upstream Release Notes
+
+- Checkmk release branch: `release/2.5.0p24`
+- Agent source: `agents/check_mk_agent.openwrt`
+- Commit: `a13eb7e74ceaa5686dee75356508ff1f07ba7457`
+
+Weitere Informationen: https://github.com/Checkmk/checkmk/releases/latest
+
+---
+
 ## [2.5.0.22.2] - 2026-11-30
 
 ### Upstream Release Notes

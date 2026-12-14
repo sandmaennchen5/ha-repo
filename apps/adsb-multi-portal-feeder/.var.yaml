@@ -3,10 +3,10 @@ icon: "✈️"
 stage: "stable"
 
 version_strategy: "upstream_revision"
-upstream_version: "2.11.0"
+upstream_version: "2.12.0"
 upstream_repo: "docker.io/thomx/fr24feed-piaware"
 upstream_tracking_tag: "latest"
-upstream_commit: "sha256:49c1f06aa1a6b7c49b400810259b894e63ca34d79717aaa4d8aa31269aa4d022"
+upstream_commit: "sha256:56515b322f9a67f9f0d0554b960fe733ed27462c8e2a9e26506051c99f4b10aa"
 autoupdater: true
 
 build: ""
@@ -17,5 +17,5 @@ image_size: "249 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-11-23"
+updated: "2026-12-14"
 source: "docker.io/thomx/fr24feed-piaware"
