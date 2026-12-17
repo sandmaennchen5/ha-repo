@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [2.45.6.1] - 2026-12-17
+
+### Docker Hub
+
+- Docker Hub image: `docker.io/portainer/portainer-ce:2.45.6-alpine`
+- Digest: `sha256:d6763f4fe52489f0610ef1dd43c445aa78d797f0fb65ca88a84608e1d78992a4`
+- Aktualisiert auf Docker Hub: 2026-12-17
+
+Weitere Informationen: https://docker.io/portainer/portainer-ce
+
+---
+
 ## [2.45.5.1] - 2026-12-09
 
 ### Docker Hub

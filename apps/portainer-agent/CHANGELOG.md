@@ -1,6 +1,20 @@
 # Changelog
 
 
+## [2026.12.2] - 2026-12-17
+
+### Enthaltene Upstream-Versionen
+
+- LTS: `2.45.6`
+- STS: `3.2.1`
+
+### Änderungen
+
+- LTS: `2.45.5` → `2.45.6`
+- STS: `3.2.0` → `3.2.1`
+
+---
+
 ## [2026.12.1] - 2026-12-10
 
 ### Enthaltene Upstream-Versionen

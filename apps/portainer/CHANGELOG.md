@@ -1,6 +1,22 @@
 # Changelog
 
 
+## [2026.12.2] - 2026-12-17
+
+### Enthaltene Upstream-Versionen
+
+- LTS: `CE 2.45.6, EE 2.45.6`
+- STS: `CE 2.45.6, EE 3.2.1`
+
+### Änderungen
+
+- LTS: `2.45.5` → `2.45.6`
+- STS: `2.45.5` → `2.45.6`
+- EE LTS: `2.45.5` → `2.45.6`
+- EE STS: `3.2.0` → `3.2.1`
+
+---
+
 ## [2026.12.1] - 2026-12-10
 
 ### Enthaltene Upstream-Versionen
