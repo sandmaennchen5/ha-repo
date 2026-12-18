@@ -1,6 +1,19 @@
 # Changelog
 
 
+## [13.6.1] - 2026-12-18
+
+### GitHub Container Registry
+
+### Security
+- This release includes an important security fix. We recommend updating your Homey as soon as possible.
+
+Release Notes: https://homey.app/en-us/wiki/homey-shs-changelog/
+
+Weitere Informationen: https://ghcr.io/athombv/homey-shs
+
+---
+
 ## [13.6.0] - 2026-12-07
 
 ### GitHub Container Registry
