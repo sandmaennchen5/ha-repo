@@ -8,8 +8,8 @@
 [![CodeFactor][codefactor-badge]][codefactor-url]
 
 <!-- BADGES-START -->
-![Version](https://img.shields.io/badge/version-v1.22.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
+![Version](https://img.shields.io/badge/version-v1.22.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--11-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
@@ -17,9 +17,9 @@
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
 ![Image Size](https://img.shields.io/badge/size-57_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.22.1-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v1.22.2-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fnewt-informational)
-![Commit](https://img.shields.io/badge/commit-f972fa57f08487d6bcb1fdb9405d26c6bbdd8efc-informational)
+![Commit](https://img.shields.io/badge/commit-7bc36b000467571f65b9e9529a3e957642df4bae-informational)
 <!-- BADGES-END -->
 
 Newt ist ein Home Assistant Add-on für den Pangolin WireGuard-Tunnel-Client und TCP/UDP-Proxy. Es verbindet deinen Home Assistant Host sicher mit einem Pangolin-Server und ermöglicht Zugriff auf private Dienste über einen User-Space WireGuard-Tunnel.

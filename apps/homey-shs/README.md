@@ -9,15 +9,15 @@
 
 <!-- BADGES-START -->
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v13.6.0-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
+![Version](https://img.shields.io/badge/version-v13.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--18-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
-![Image Size](https://img.shields.io/badge/size-285_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v13.6.0-yellow)
+![Image Size](https://img.shields.io/badge/size-277_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v13.6.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-ghcr.io%2Fathombv%2Fhomey--shs-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A98aa8f39e60b5d3fe79a8e5416e50ecffa1ac8d51b8b25df1c18709eacc4d2c0-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ab49ec1c72282ad805764d8319c8a84b900aab94c1766b001f67260a4ae12658b-informational)
 <!-- BADGES-END -->
 
 Homey Self-Hosted Server als Home Assistant-Add-on ausführen

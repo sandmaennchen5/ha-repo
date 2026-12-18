@@ -51,27 +51,27 @@ Dump1090 based feeder for FlightRadar24, FlightAware and more
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
 ![Hass.io API](https://img.shields.io/badge/hassio_api-True-blue)
 ![HA API](https://img.shields.io/badge/ha_api-True-blue)
-![Version](https://img.shields.io/badge/version-v2.11.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--23-green)
+![Version](https://img.shields.io/badge/version-v2.12.0.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--14-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Image Size](https://img.shields.io/badge/size-249_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.11.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.12.0-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fthomx%2Ffr24feed--piaware-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A49c1f06aa1a6b7c49b400810259b894e63ca34d79717aaa4d8aa31269aa4d022-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A56515b322f9a67f9f0d0554b960fe733ed27462c8e2a9e26506051c99f4b10aa-informational)
 
 ## [📊 Checkmk Agent](apps/checkmk-agent/)
 
 Expose the Checkmk monitoring agent on port 6556.
 
-![Version](https://img.shields.io/badge/version-v2.5.0.22.2-blue)
-![Updated](https://img.shields.io/badge/updated-2026--11--30-green)
+![Version](https://img.shields.io/badge/version-v2.5.0.24.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--14-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Image Size](https://img.shields.io/badge/size-12_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.5.0p22-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.5.0p24-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2FCheckmk%2Fcheckmk-informational)
-![Commit](https://img.shields.io/badge/commit-7b16f2af84f215a4f2f25930e24878c7cb9fb8fd-informational)
+![Commit](https://img.shields.io/badge/commit-a13eb7e74ceaa5686dee75356508ff1f07ba7457-informational)
 
 ## [🛟 Dockhand](apps/dockhand/)
 
@@ -93,30 +93,30 @@ Modern Docker and Compose management with Home Assistant Ingress.
 Container update monitoring and automation with Home Assistant Ingress.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v1.8.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
+![Version](https://img.shields.io/badge/version-v1.8.1.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--14-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-153_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.8.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v1.8.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fcodeswhat%2Fdrydock-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Ab9947eafc46a322a0c449d25d00cd21f5238c54ce6748184954f41e19e8ae8f8-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Aa4f85f4aebc8c5bca92e03b2bad9317c8e5e88bead944b11d9c6920e8b97d552-informational)
 
 ## [🏠 Homey Self-Hosted Server](apps/homey-shs/)
 
 Run Homey Self-Hosted Server on Home Assistant OS.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v13.6.0-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--07-green)
+![Version](https://img.shields.io/badge/version-v13.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--18-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
-![Image Size](https://img.shields.io/badge/size-285_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v13.6.0-yellow)
+![Image Size](https://img.shields.io/badge/size-277_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v13.6.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-ghcr.io%2Fathombv%2Fhomey--shs-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A98aa8f39e60b5d3fe79a8e5416e50ecffa1ac8d51b8b25df1c18709eacc4d2c0-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ab49ec1c72282ad805764d8319c8a84b900aab94c1766b001f67260a4ae12658b-informational)
 
 ## [🏠 OpenCCU (HA Repo)](apps/openccu/)
 
@@ -152,15 +152,15 @@ Proxy to externally running OpenCCU
 HomeMatic/homematicIP CCU central based on OpenCCU (Snapshot)
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.89.14.20261209-c9b6bec-ha1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v3.89.14.20261217-b9f3e13-ha1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Privileged](https://img.shields.io/badge/privileged-IPC_LOCK%7CSYS_ADMIN%7CSYS_RAWIO%7CSYS_RESOURCE%7CNET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261209-c9b6bec-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261217-b9f3e13-yellow)
 ![Repo](https://img.shields.io/badge/repo-https%3A%2F%2Fgithub.com%2FOpenCCU%2FOpenCCU-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A5b7c8872f31891c1cb8d8c18f80f72468f80e1f1e6d9aae35023bbbb12d8f5df-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ab8d7215b4d8842b2965d89ae78f4ae779c515c9c3eb5a607655ad6c934a2e105-informational)
 
 ## [🏠 OpenCCU HAP/DRAP-Helper (HA Repo)](apps/openccu-hapdrap/)
 
@@ -193,46 +193,46 @@ Browser SDR with multimon-ng ZVEI and a dedicated RTL-SDR
 
 Official Pangolin CLI and WireGuard VPN client and Site Connector for Linux.
 
-![Version](https://img.shields.io/badge/version-v0.24.1.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
+![Version](https://img.shields.io/badge/version-v0.24.3.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--11-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Host Network](https://img.shields.io/badge/host_network-True-blue)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-40_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v0.24.1-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v0.24.3-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fcli-informational)
-![Commit](https://img.shields.io/badge/commit-d6c066ba5ef24161081545fc31f253565169df13-informational)
+![Commit](https://img.shields.io/badge/commit-9de8903d37026bb8de39319fc54f678f837651eb-informational)
 
 ## [🐳 Portainer (Edition Selector)](apps/portainer/)
 
 Portainer CE/BE with selectable LTS/STS channel, ingress and data migration.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v2026.12.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--10-green)
+![Version](https://img.shields.io/badge/version-v2026.12.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-226_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.45.5-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.45.6-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ce-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A99d943f885f46455480dc4b23e865d155b8769357844e0de5cec0360a72899b5-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ad6763f4fe52489f0610ef1dd43c445aa78d797f0fb65ca88a84608e1d78992a4-informational)
 
 ## [🔗 Portainer Agent (Channel Selector)](apps/portainer-agent/)
 
 Portainer Agent with selectable LTS/STS channel.
 
-![Version](https://img.shields.io/badge/version-v2026.12.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--10-green)
+![Version](https://img.shields.io/badge/version-v2026.12.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-stable-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-75_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v3.2.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.2.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fagent-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Aaac1239a4ee00252126e804d30292f16422a045423ec0377578c2e1ee56d8a63-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ad595701b19ced935efadb774e5ad41f4d227b411f0d218de43be93047cc7d515-informational)
 
 ## Deprecated apps
 
@@ -240,8 +240,8 @@ Portainer Agent with selectable LTS/STS channel.
 
 Secure remote access with Pangolin tunnels.
 
-![Version](https://img.shields.io/badge/version-v1.22.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--08-green)
+![Version](https://img.shields.io/badge/version-v1.22.2-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--11-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Privileged](https://img.shields.io/badge/privileged-NET_ADMIN%7CSYS_MODULE-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
@@ -249,9 +249,9 @@ Secure remote access with Pangolin tunnels.
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
 ![Image Size](https://img.shields.io/badge/size-57_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.22.1-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v1.22.2-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2Ffosrl%2Fnewt-informational)
-![Commit](https://img.shields.io/badge/commit-f972fa57f08487d6bcb1fdb9405d26c6bbdd8efc-informational)
+![Commit](https://img.shields.io/badge/commit-7bc36b000467571f65b9e9529a3e957642df4bae-informational)
 
 ### [🍃 Pangolin - Olm Client](apps/pangolin-olm/)
 
@@ -273,89 +273,89 @@ Advanced WireGuard client for remote access to Pangolin and Newt sites.
 
 Portainer Agent with selectable LTS/STS channel.
 
-![Version](https://img.shields.io/badge/version-v2.45.5.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v2.45.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-42_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.45.5-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.45.6-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fagent-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A8c14445662abfe872fd45dd2882599ef83133c8f78785204624a4e0f889eaeec-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A3258c36aacc57a5b0610229dbf81049ebbe36b00e4fe63bc7fa031328bbfe611-informational)
 
 ### [🔗 Portainer Agent STS](apps/portainer-agent-sts/)
 
 Portainer Agent with selectable LTS/STS channel.
 
-![Version](https://img.shields.io/badge/version-v3.2.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v3.2.1.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-43_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v3.2.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.2.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fagent-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Aaac1239a4ee00252126e804d30292f16422a045423ec0377578c2e1ee56d8a63-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ad595701b19ced935efadb774e5ad41f4d227b411f0d218de43be93047cc7d515-informational)
 
 ### [🐳 Portainer CE LTS](apps/portainer-ce-lts/)
 
 Portainer CE/BE with selectable LTS/STS channel, ingress and data migration.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v2.45.5.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v2.45.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-68_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.45.5-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.45.6-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ce-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A99d943f885f46455480dc4b23e865d155b8769357844e0de5cec0360a72899b5-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ad6763f4fe52489f0610ef1dd43c445aa78d797f0fb65ca88a84608e1d78992a4-informational)
 
 ### [🐳 Portainer CE STS](apps/portainer-ce-sts/)
 
 Portainer CE/BE with selectable LTS/STS channel, ingress and data migration.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v2.45.5.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v2.45.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-68_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.45.5-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.45.6-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ce-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A99d943f885f46455480dc4b23e865d155b8769357844e0de5cec0360a72899b5-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Ad6763f4fe52489f0610ef1dd43c445aa78d797f0fb65ca88a84608e1d78992a4-informational)
 
 ### [💼 Portainer EE LTS](apps/portainer-ee-lts/)
 
 Portainer CE/BE with selectable LTS/STS channel, ingress and data migration.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v2.45.5.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v2.45.6.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-87_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v2.45.5-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v2.45.6-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ee-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Ad293ea53f852f56e267a08961f20096bad9338ecdba3d7b3130092100872cb8f-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3Aafbe59ce68fb6849984a4e61c85180bebeb6b2cf51a1318fb20899299aca989b-informational)
 
 ### [💼 Portainer EE STS](apps/portainer-ee-sts/)
 
 Portainer CE/BE with selectable LTS/STS channel, ingress and data migration.
 
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.2.0.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--09-green)
+![Version](https://img.shields.io/badge/version-v3.2.1.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
 ![Stage](https://img.shields.io/badge/stage-deprecated-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
 ![Image Size](https://img.shields.io/badge/size-87_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v3.2.0-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.2.1-yellow)
 ![Repo](https://img.shields.io/badge/repo-docker.io%2Fportainer%2Fportainer--ee-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3A0835af829ad628278d7baf2ae7ac5624f07ca6ed0d16e2a0740b91fc243f5a33-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A8431cbc92ccc7b5201b6356a193f78df68a579830a74631744f1058fb42e2def-informational)
 
 <!-- APPS-LIST-END -->
 
