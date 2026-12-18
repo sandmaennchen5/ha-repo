@@ -13,7 +13,7 @@ lint: ""
 yaml_lint: ""
 code_quality: ""
 
-image_size: "285 MB"
+image_size: "277 MB"
 
 custom_shield: ""
 custom_flag: ""
