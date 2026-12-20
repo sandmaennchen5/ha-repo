@@ -2,15 +2,15 @@
 
 <!-- BADGES-START -->
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v1.0.61.1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--10-green)
+![Version](https://img.shields.io/badge/version-v1.0.62.1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--20-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Docker API](https://img.shields.io/badge/docker_api-True-blue)
-![Image Size](https://img.shields.io/badge/size-203_MB-informational)
-![Upstream](https://img.shields.io/badge/upstream-v1.0.61-yellow)
+![Image Size](https://img.shields.io/badge/size-204_MB-informational)
+![Upstream](https://img.shields.io/badge/upstream-v1.0.62-yellow)
 ![Repo](https://img.shields.io/badge/repo-github.com%2FFinsys%2Fdockhand-informational)
-![Commit](https://img.shields.io/badge/commit-c1c7367fb1a3367c1a51a5a80478598af8a08036-informational)
+![Commit](https://img.shields.io/badge/commit-1c89d45c95df0757e4c00d547175b2b707fb96a8-informational)
 <!-- BADGES-END -->
 
 Dockhand als Home-Assistant-App mit Ingress, persistentem Speicher und lokaler

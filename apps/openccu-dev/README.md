@@ -2,15 +2,15 @@
 
 <!-- BADGES-START -->
 ![Ingress](https://img.shields.io/badge/ingress-True-blue)
-![Version](https://img.shields.io/badge/version-v3.89.14.20261217-b9f3e13-ha1-blue)
-![Updated](https://img.shields.io/badge/updated-2026--12--17-green)
+![Version](https://img.shields.io/badge/version-v3.89.14.20261219-71dd709-ha1-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--19-green)
 ![Stage](https://img.shields.io/badge/stage-experimental-orange)
 ![Privileged](https://img.shields.io/badge/privileged-IPC_LOCK%7CSYS_ADMIN%7CSYS_RAWIO%7CSYS_RESOURCE%7CNET_ADMIN-red)
 ![Arch](https://img.shields.io/badge/arch-aarch64%2C%20amd64-green)
 ![Kernel Modules](https://img.shields.io/badge/kernel_modules-True-blue)
-![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261217-b9f3e13-yellow)
+![Upstream](https://img.shields.io/badge/upstream-v3.89.14.20261219-71dd709-yellow)
 ![Repo](https://img.shields.io/badge/repo-https%3A%2F%2Fgithub.com%2FOpenCCU%2FOpenCCU-informational)
-![Commit](https://img.shields.io/badge/commit-sha256%3Ab8d7215b4d8842b2965d89ae78f4ae779c515c9c3eb5a607655ad6c934a2e105-informational)
+![Commit](https://img.shields.io/badge/commit-sha256%3A65ef33939cf52c8e3d09737ba986d66772d05b4ff30742769df0d9b19de1d403-informational)
 <!-- BADGES-END -->
 
 Vollständige OpenCCU-Snapshot-Instanz mit lokalem Funkzugriff.
