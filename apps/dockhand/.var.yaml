@@ -3,9 +3,9 @@ icon: "🛟"
 stage: "experimental"
 
 version_strategy: "upstream_revision"
-upstream_version: "1.0.61"
+upstream_version: "1.0.62"
 upstream_repo: "github.com/Finsys/dockhand"
-upstream_commit: "c1c7367fb1a3367c1a51a5a80478598af8a08036"
+upstream_commit: "1c89d45c95df0757e4c00d547175b2b707fb96a8"
 changelog_url: "https://github.com/Finsys/dockhand/releases"
 autoupdater: true
 
@@ -17,5 +17,5 @@ image_size: "203 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-12-10"
+updated: "2026-12-20"
 source: "github.com/Finsys/dockhand"
