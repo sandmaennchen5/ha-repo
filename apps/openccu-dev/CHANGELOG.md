@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.89.15.20261222-aced579-ha1
+
+- Original: `ghcr.io/openccu/openccu:3.89.15.20261222-aced579`.
+- Pinned image and checked overlay; original runtime retained.
+
 ## 3.89.14.20261221-7cf2e34-ha1
 
 - Original: `ghcr.io/openccu/openccu:3.89.14.20261221-7cf2e34`.
