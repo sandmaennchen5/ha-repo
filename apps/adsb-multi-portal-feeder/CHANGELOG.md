@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [2.14.0.1] - 2026-12-23
+
+### Docker Hub
+
+- Docker Hub image: `docker.io/thomx/fr24feed-piaware:2.14.0`
+- Digest: `sha256:4ff8bc8fffe92b11951f8c489cc73b3280a26c1035c79e7006ad0218717eae81`
+- Aktualisiert auf Docker Hub: 2026-12-23
+
+Weitere Informationen: https://docker.io/thomx/fr24feed-piaware
+
+---
+
 ## [2.12.0.1] - 2026-12-14
 
 ### Docker Hub
