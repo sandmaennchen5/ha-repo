@@ -1,12 +1,12 @@
 {
-  "upstream_version": "3.89.14.20261121",
+  "upstream_version": "3.89.16.20261223",
   "image": "ghcr.io/openccu/openccu",
-  "image_digest": "sha256:5109950a533e1497e322ae2d30d624d479e4188dc665df86668538faf69b4463",
-  "metadata_commit": "c69d0b781c591e49b63dad272a341a2e8ccb9e6f",
-  "source_commit": "7d41ba9fbfd90ec35a1ed97ff001ca59a57f4c3a",
+  "image_digest": "sha256:0e7649b83ffe28b6fd31bbc400572b6acaa59fc2524922a67569af7defc102de",
+  "metadata_commit": "5cab23fd00af246133ef1513580cf4e43bc4adad",
+  "source_commit": "662c3f761cc727fc881435314f19d03b82233540",
   "patch_commit": "4a84f7aa7c69ac93685080a02f40832fc63fcbfa",
   "original_proxy_sha256": "e4aa50ade7dec5ea0c2678c33bd6b90157baec7086a3043df0914c8d9c4108c5",
   "patched_proxy_sha256": "45296948ffe25454ee33ed7eadfe06e2dd53067cbedfe976a951f4f4c1b431a2",
-  "config_sha256": "1eb65a544ac4ec2904a2ce0fd1a3d4cbc1bf450ef9e50572cc3287c1a40d9cae",
+  "config_sha256": "1d227362fb874f7a444273e845ec6521e80d80935f029e471c7938bf59f364aa",
   "revision": 1
 }
