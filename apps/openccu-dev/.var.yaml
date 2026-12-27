@@ -3,9 +3,9 @@ icon: 🏠
 stage: experimental
 version_strategy: upstream_revision
 upstream_strategy: openccu_overlay
-upstream_version: 3.89.16.20261226-9fe1cfa
+upstream_version: 3.89.16.20261227-b93a8ee
 upstream_repo: https://github.com/OpenCCU/OpenCCU
-upstream_commit: sha256:629ef3d14fc57870e13172adfbef025d75094b055bb9635c12defe872374cfe5
+upstream_commit: sha256:61ad94048770df5ea224d57c5285e5dd87deb7ffc447ab7155bed03a914251ff
 autoupdater: true
-updated: '2026-12-26'
+updated: '2026-12-27'
 source: github.com/OpenCCU/OpenCCU
