@@ -3,7 +3,7 @@ icon: "⚓"
 stage: "experimental"
 
 version_strategy: "upstream_revision"
-upstream_version: "1.8.1"
+upstream_version: "1.9.0"
 upstream_repo: "docker.io/codeswhat/drydock"
 changelog_url: "https://github.com/CodeSWhat/drydock/blob/main/CHANGELOG.md"
 autoupdater: true
@@ -16,7 +16,7 @@ image_size: "153 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-12-14"
+updated: "2026-12-27"
 source: "docker.io/codeswhat/drydock"
 
-upstream_commit: "sha256:a4f85f4aebc8c5bca92e03b2bad9317c8e5e88bead944b11d9c6920e8b97d552"
+upstream_commit: "sha256:38cef392a9918257d5678eb5dcb79d78c71f19bd36f9dfde216ee2300ce6cccc"

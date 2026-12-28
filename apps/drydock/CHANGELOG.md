@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [1.9.0.1] - 2026-12-27
+
+### Docker Hub
+
+- Docker Hub image: `docker.io/codeswhat/drydock:1.9.0`
+- Digest: `sha256:38cef392a9918257d5678eb5dcb79d78c71f19bd36f9dfde216ee2300ce6cccc`
+- Aktualisiert auf Docker Hub: 2026-12-27
+
+Weitere Informationen: https://docker.io/codeswhat/drydock
+
+---
+
 ## [1.8.1.1] - 2026-12-14
 
 ### Docker Hub
