@@ -1,6 +1,38 @@
 # Changelog
 
 
+## [1.12.0.1] - 2026-12-28
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/olm@sha256:2064ee52e326fec8122eea2928ee0b45911d5244ed2d4b112a9fb372489b8204`
+- Docker Hub: `docker.io/fosrl/olm@sha256:2064ee52e326fec8122eea2928ee0b45911d5244ed2d4b112a9fb372489b8204`
+**Tag:** `1.12.0`
+
+
+## What's Changed
+- Add user agent id to olm.go client.go
+- Add match domains input control to settings
+- Add routing to different upstream DNS servers based on match domains
+- Add AI app governance proxy
+- Fix bind IPv4-only on Apple networks without IPv6
+- Fix reach IPv4 servers through NAT64
+- Fix handle invalid WireGuard keys without exiting
+- Fix handle IPv6 literal exit node and site endpoints
+- Fix pick exit node addresses again when the network changes
+- Fix org switching sometimes not using new org settings
+
+
+## New Contributors
+* @iconoclasthero made their first contribution in https://github.com/fosrl/olm/pull/228
+
+**Full Changelog**: https://github.com/fosrl/olm/compare/1.11.2...1.12.0
+
+Weitere Informationen: https://github.com/fosrl/olm/releases/latest
+
+---
+
 ## [1.11.2.1] - 2026-12-10
 
 ### Upstream Release Notes

@@ -3,9 +3,9 @@ icon: "🍃"
 stage: "deprecated"
 
 version_strategy: "upstream_revision"
-upstream_version: "1.11.2"
+upstream_version: "1.12.0"
 upstream_repo: "github.com/fosrl/olm"
-upstream_commit: "4bd0c917271177c69060de5970571e1f94a5b9e8"
+upstream_commit: "f34acafb86edfdc814f9e08afa3d752f9a1f4c4c"
 autoupdater: true
 
 build: ""
@@ -16,5 +16,5 @@ image_size: "31 MB"
 custom_shield: ""
 custom_flag: ""
 
-updated: "2026-12-10"
+updated: "2026-12-28"
 source: "github.com/fosrl/olm"

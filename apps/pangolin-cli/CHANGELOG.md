@@ -1,6 +1,40 @@
 # Changelog
 
 
+## [0.25.0.1] - 2026-12-28
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/cli@sha256:8da0af310c59cae3d0d21fc2727e62c431ec30b75a0ae1ef68e7576fe587c562`
+- Docker Hub: `docker.io/fosrl/pangolin-cli@sha256:8da0af310c59cae3d0d21fc2727e62c431ec30b75a0ae1ef68e7576fe587c562`
+**Tag:** `0.25.0`
+
+
+## What's Changed
+- Add match domains input control to settings
+- Add routing to different upstream DNS servers based on match domains
+- Add AI app governance proxy
+- Fix bind IPv4-only on Apple networks without IPv6
+- Fix reach IPv4 servers through NAT64
+- Fix handle invalid WireGuard keys without exiting
+- Fix handle IPv6 literal exit node and site endpoints
+- Fix pick exit node addresses again when the network changes
+- Fix org switching sometimes not using new org settings
+- Fix name the HTTP status when a reply isn't JSON
+- Fix set the MTU on the Wintun adapter on Windows
+- Improve skip installation when current Newt version is up to date
+- Improve prefer native IPv6 over a CLAT and re-resolve exit nodes on demand
+
+## New Contributors
+* @SyedMoin-lab made their first contribution in https://github.com/fosrl/cli/pull/217
+
+**Full Changelog**: https://github.com/fosrl/cli/compare/0.24.3...0.25.0
+
+Weitere Informationen: https://github.com/fosrl/cli/releases/latest
+
+---
+
 ## [0.24.3.1] - 2026-12-11
 
 ### Upstream Release Notes

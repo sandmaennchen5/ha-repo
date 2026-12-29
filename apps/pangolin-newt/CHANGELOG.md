@@ -1,6 +1,34 @@
 # Changelog
 
 
+## [1.23.0] - 2026-12-28
+
+### Upstream Release Notes
+
+## Container Images
+- GHCR: `ghcr.io/fosrl/newt@sha256:15e689ad40b9cfea2794430303805b6019ffe946e8be836945b5adb5082dbc56`
+- Docker Hub: `docker.io/fosrl/newt@sha256:15e689ad40b9cfea2794430303805b6019ffe946e8be836945b5adb5082dbc56`
+**Tag:** `1.23.0`
+
+
+## What's Changed
+- Fix reach IPv4 peers through NAT64 in SharedBind
+- Fix crashing when invalid WireGuard keys are received
+- Fix set the MTU on the Wintun adapter on Windows
+- Improve skip installation when current Newt version is up to date
+- Improve pick one address family for exit nodes by route
+- Improve prefer native IPv6 over a CLAT and re-resolve exit nodes on demand
+
+## New Contributors
+* @TuncTaylan made their first contribution in https://github.com/fosrl/newt/pull/512
+* @The-Peacemaker made their first contribution in https://github.com/fosrl/newt/pull/518
+
+**Full Changelog**: https://github.com/fosrl/newt/compare/1.22.2...1.23.0
+
+Weitere Informationen: https://github.com/fosrl/newt/releases/latest
+
+---
+
 ## [1.22.2] - 2026-12-11
 
 ### Upstream Release Notes
